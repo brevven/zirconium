@@ -325,6 +325,8 @@ if mods.bzsilicon then
   synth_i = "silica"
 elseif data.raw.item["sand"] then
   synth_i = "sand"
+elseif data.raw.item["kr-sand"] then
+  synth_i = "kr-sand"
 end
 data:extend({
   {
