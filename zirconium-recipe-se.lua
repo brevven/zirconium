@@ -54,7 +54,7 @@ if mods["space-exploration"] then
     },
     energy_required = 60,
     ingredients = {
-      {name = "zirconia", amount = 24},
+      { type = "item", name = "zirconia", amount = 24},
       {type = "fluid", name = "se-pyroflux", amount = 10},
     },
     enabled = false,

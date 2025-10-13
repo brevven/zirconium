@@ -39,8 +39,8 @@ data:extend({
      --      energy_required = 8,
      --      ingredients = {util.item("zircon", 5)},
      --      results = mods.bztitanium and util.me.byproduct() and {
-     --        {name="zirconia", amount_min=4, amount_max=5},
-     --        {name="titanium-ore", amount=1, probability=.5}
+     --        { type = "item", name = "zirconia", amount_min=4, amount_max=5},
+     --        { type = "item", name = "titanium-ore", amount=1, probability=.5}
      --      } or {util.item("zirconia", 5)}
      --    } or
     main_product = "zirconia",
@@ -58,7 +58,7 @@ data:extend({
     --   energy_required = 3.2,
     --   ingredients = {util.item("zircon", 1)},
     --   results = mods.bztitanium and util.me.byproduct() and {
-    --     util.item("zirconia", 1), {name="titanium-ore", amount=1, probability=.05}
+    --     util.item("zirconia", 1), { type = "item", name = "titanium-ore", amount=1, probability=.05}
     --     } or {util.item("zirconia", 2)}
     -- }
   },
