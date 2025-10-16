@@ -39,8 +39,8 @@ data:extend({
      --      energy_required = 8,
      --      ingredients = {util.item("zircon", 5)},
      --      results = mods.bztitanium and util.me.byproduct() and {
-     --        {name="zirconia", amount_min=4, amount_max=5},
-     --        {name="titanium-ore", amount=1, probability=.5}
+     --        { type = "item", name = "zirconia", amount_min=4, amount_max=5},
+     --        { type = "item", name = "titanium-ore", amount=1, probability=.5}
      --      } or {util.item("zirconia", 5)}
      --    } or
     main_product = "zirconia",
@@ -58,7 +58,7 @@ data:extend({
     --   energy_required = 3.2,
     --   ingredients = {util.item("zircon", 1)},
     --   results = mods.bztitanium and util.me.byproduct() and {
-    --     util.item("zirconia", 1), {name="titanium-ore", amount=1, probability=.05}
+    --     util.item("zirconia", 1), { type = "item", name = "titanium-ore", amount=1, probability=.05}
     --     } or {util.item("zirconia", 2)}
     -- }
   },
@@ -208,11 +208,11 @@ data:extend({
     icon = "__bzzirconium__/graphics/icons/cermet.png",
     icon_size = 128,
     pictures = {
-      {filename = "__bzzirconium__/graphics/icons/cermet.png",   size=128, scale=0.125},
-      {filename = "__bzzirconium__/graphics/icons/cermet-1.png", size=128, scale=0.125},
-      {filename = "__bzzirconium__/graphics/icons/cermet-2.png", size=128, scale=0.125},
-      {filename = "__bzzirconium__/graphics/icons/cermet-3.png", size=128, scale=0.125},
-      {filename = "__bzzirconium__/graphics/icons/cermet-4.png", size=128, scale=0.125},
+      {filename = "__bzzirconium__/graphics/icons/cermet.png",   size=128, scale=0.25},
+      {filename = "__bzzirconium__/graphics/icons/cermet-1.png", size=128, scale=0.25},
+      {filename = "__bzzirconium__/graphics/icons/cermet-2.png", size=128, scale=0.25},
+      {filename = "__bzzirconium__/graphics/icons/cermet-3.png", size=128, scale=0.25},
+      {filename = "__bzzirconium__/graphics/icons/cermet-4.png", size=128, scale=0.25},
     },
     inventory_move_sound = item_sounds.wire_inventory_move,
     pick_sound = item_sounds.wire_inventory_pickup,
@@ -325,6 +325,8 @@ if mods.bzsilicon then
   synth_i = "silica"
 elseif data.raw.item["sand"] then
   synth_i = "sand"
+elseif data.raw.item["kr-sand"] then
+  synth_i = "kr-sand"
 end
 data:extend({
   {
